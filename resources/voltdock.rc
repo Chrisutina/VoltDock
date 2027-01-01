@@ -1,0 +1,31 @@
+#define RT_MANIFEST 24
+1 RT_MANIFEST "voltdock.manifest.xml"
+1 ICON "../icons/icon.ico"
+
+#define STRINGIFY_LITERAL(x) #x
+#define VERSION_STRING(x) STRINGIFY_LITERAL(x)
+1 VERSIONINFO
+FILEVERSION VD_MAJOR,VD_MINOR,VD_PATCH,0
+PRODUCTVERSION VD_MAJOR,VD_MINOR,VD_PATCH,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0x0L
+FILEOS 0x40004L
+FILETYPE 0x1L
+FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName", "Chrisutina"
+            VALUE "FileDescription", "VoltDock - Wireless Battery and Media HUD"
+            VALUE "FileVersion", VERSION_STRING(VD_VERSION)
+            VALUE "ProductName", "VoltDock"
+            VALUE "ProductVersion", VERSION_STRING(VD_VERSION)
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END
